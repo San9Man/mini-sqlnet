@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/venv311/env/
+data/raw/
+data/processed/*.json
+checkpoints/*.pt
+checkpoints/*.json
+.DS_Store
+.vscode/

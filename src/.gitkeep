@@ -1,0 +1,11 @@
+
+---
+
+### File 13: Create placeholder files
+
+Create empty `.gitkeep` files to preserve folder structure:
+
+```bash
+touch data/processed/.gitkeep
+touch checkpoints/.gitkeep
+touch static/.gitkeeps
